@@ -50,6 +50,11 @@ const daftarPetugas = [
     email: "ayunestiii@student.gunadarma.ac.id",
     telepon: "0895-3851-47578",
   },
+  {
+    nama: "zalfa Humaira",
+    email: "zalfahumaira@student.gunadarma.ac.id",
+    telepon: "0813-8907-5115",
+  },
 ]; 
 
 // ponytail: slug otomatis dari nama — spasi jadi dash, huruf kecil, tanpa field slug manual
