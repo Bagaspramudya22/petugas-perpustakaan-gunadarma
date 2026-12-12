@@ -7,32 +7,32 @@ const daftarPetugas = [
   },
   {
     nama: "Bagas Pramudya",
-    email: "bagaspramudya@student.gunadarma.ac.id",
+    email: "bagaspramudya22@student.gunadarma.ac.id",
     telepon: "0852-8170-1342",
   },
   {
     nama: "Muhammad Afriza Maulana",
-    email: "muhammadafrizamaulana@student.gunadarma.ac.id",
+    email: "afrizaa@student.gunadarma.ac.id",
     telepon: "0857-8115-5552",
   },
   {
     nama: "Reni Febrianti",
-    email: "renifebrianti@student.gunadarma.ac.id",
+    email: "renifeb@student.gunadarma.ac.id",
     telepon: "0838-0427-7617",
   },
   {
     nama: "Nanda Tazkia Zahra",
-    email: "nandatazkiazahra@student.gunadarma.ac.id",
+    email: "nandatazkiaa@student.gunadarma.ac.id",
     telepon: "0857-8284-9370",
   },
   {
     nama: "Muzdalifah Aliah",
-    email: "muzdalifahaliah@student.gunadarma.ac.id",
+    email: "allysmrl@student.gunadarma.ac.id",
     telepon: "0857-8888-5779",
   },
   {
     nama: "Hanum Adya Sekar Pertiwi",
-    email: "hanumadyasekarpertiwi@student.gunadarma.ac.id",
+    email: "hanumadya@student.gunadarma.ac.id",
     telepon: "0855-8874-633",
   },
   {
@@ -51,9 +51,29 @@ const daftarPetugas = [
     telepon: "0895-3851-47578",
   },
   {
-    nama: "zalfa Humaira",
+    nama: "Zalfa Humaira",
     email: "zalfahumaira@student.gunadarma.ac.id",
     telepon: "0813-8907-5115",
+  },
+  {
+    nama: "Cindy Amanda Juwiyta Rahayu",
+    email: "cindyamanda@student.gunadarma.ac.id",
+    telepon: "0838-7524-1433",
+  },
+  {
+    nama: "Jauzi Tyas Candralaksmi",
+    email: "jauzityascl@student.gunadarma.ac.id",
+    telepon: "0898-8703-818",
+  },
+  {
+    nama: "Nayla Nazwa Kezia Syhwa",
+    email: "nksnayla@student.gunadarma.ac.id",
+    telepon: "0896-5752-5588",
+  },
+  {
+    nama: "Putri Wahyuningsih",
+    email: "putriyuni@student.gunadarma.ac.id",
+    telepon: "0896-5752-5588",
   },
 ]; 
 
