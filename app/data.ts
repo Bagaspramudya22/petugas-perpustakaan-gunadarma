@@ -46,11 +46,11 @@ const daftarPetugas = [
     telepon: "0878-3456-7895",
   },
   {
-    nama: "Nadiya",
-    email: "nadiya@student.gunadarma.ac.id",
-    telepon: "0851-5771-4896",
+    nama: "Galuh Ayunesti",
+    email: "ayunestiii@student.gunadarma.ac.id",
+    telepon: "0895-3851-47578",
   },
-];
+]; 
 
 // ponytail: slug otomatis dari nama — spasi jadi dash, huruf kecil, tanpa field slug manual
 export function slugify(nama: string) {
