@@ -58,7 +58,7 @@ const daftarPetugas = [
   {
     nama: "Putri Wahyuningsih",
     email: "putriyuni@student.gunadarma.ac.id",
-    telepon: "0896-5752-5588",
+    telepon: "0813-8006-5751",
   },
   {
     nama: "Reihan Achmad Susilo",
