@@ -1,6 +1,6 @@
 import Image from "next/image";
-import Link from "next/link";
-import { petugas, inisial } from "./data";
+import { petugas } from "./data";
+import DaftarPetugas from "./daftar-petugas";
 
 export default function Home() {
   return (
@@ -29,26 +29,7 @@ export default function Home() {
       </header>
 
       <main className="mx-auto max-w-6xl px-5 py-8 sm:px-8 sm:py-10">
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {petugas.map((p) => (
-            <Link
-              key={p.slug}
-              href={`/${p.slug}`}
-              className="flex items-center gap-4 rounded-md border border-zinc-200 bg-white p-5 shadow-lg transition hover:-translate-y-0.5 hover:border-primary/100 hover:shadow-md"
-            >
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-primary text-lg font-bold text-white">
-                {inisial(p.nama)}
-              </div>
-              <div className="min-w-0">
-                <h2 className="truncate font-semibold text-zinc-900">
-                  {p.nama}
-                </h2>
-                <p className="truncate text-sm text-zinc-500">{p.email}</p>
-                <p className="text-sm text-zinc-500">{p.telepon}</p>
-              </div>
-            </Link>
-          ))}
-        </div>
+        <DaftarPetugas petugas={petugas} />
       </main>
 
       <footer className="border-t border-zinc-100 py-6 text-center text-xs text-zinc-400">
